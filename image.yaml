@@ -3,7 +3,7 @@ schema_version: 1
 name: "arkmq-org/arkmq-org-broker-kubernetes"
 description: "ArkMQ Broker Kubernetes is a container image for running Apache Artemis messaging broker in containerized environments"
 version: "3.0.8"
-from: "quay.io/arkmq-org/arkmq-org-broker@sha256:0309ed346604e6656634b0ccf61a17f58606eb6146addd795bab578365ac5806"
+from: "quay.io/arkmq-org/arkmq-org-broker@sha256:c20959f241b4d7361e4e3a683fd1a4d28471ca7e3c1f35e1f6457719faa18aac"
 
 labels:
   - name: "io.k8s.description"
