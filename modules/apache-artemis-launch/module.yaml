@@ -7,22 +7,22 @@ execute:
 
 artifacts:
   - name: netty-tcnative-classes
-    target: netty-tcnative-classes-2.0.81.Final.jar
-    url: https://repo1.maven.org/maven2/io/netty/netty-tcnative-classes/2.0.81.Final/netty-tcnative-classes-2.0.81.Final.jar
-    md5: b7e7437d14af544661a0e9a694cbe4bd
+    target: netty-tcnative-classes-2.0.87.Final.jar
+    url: https://repo1.maven.org/maven2/io/netty/netty-tcnative-classes/2.0.87.Final/netty-tcnative-classes-2.0.87.Final.jar
+    md5: 85cc1e81ed75b19f4996e783232b4458
   - name: netty-tcnative-0
-    target: netty-tcnative-boringssl-static-2.0.81.Final-linux-x86_64.jar
-    url: https://repo1.maven.org/maven2/io/netty/netty-tcnative-boringssl-static/2.0.81.Final/netty-tcnative-boringssl-static-2.0.81.Final-linux-x86_64.jar
-    md5: ece14a2589c6414005dcfde23e4dcb14
+    target: netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar
+    url: https://repo1.maven.org/maven2/io/netty/netty-tcnative-boringssl-static/2.0.87.Final/netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar
+    md5: c31a10f7029835e0b2251000464c3564
   - name: netty-tcnative-1
-    target: netty-tcnative-boringssl-static-2.0.81.Final-linux-aarch_64.jar
-    url: https://repo1.maven.org/maven2/io/netty/netty-tcnative-boringssl-static/2.0.81.Final/netty-tcnative-boringssl-static-2.0.81.Final-linux-aarch_64.jar
-    md5: e7fe87cbd54805fb98ce342dbbae85f4
+    target: netty-tcnative-boringssl-static-2.0.87.Final-linux-aarch_64.jar
+    url: https://repo1.maven.org/maven2/io/netty/netty-tcnative-boringssl-static/2.0.87.Final/netty-tcnative-boringssl-static-2.0.87.Final-linux-aarch_64.jar
+    md5: 9bf4f0ae7986a9a68f8dbb6047fd20b4
   - name: netty-tcnative-2
-    target: netty-tcnative-boringssl-static-2.0.81.Final-osx-x86_64.jar
-    url: https://repo1.maven.org/maven2/io/netty/netty-tcnative-boringssl-static/2.0.81.Final/netty-tcnative-boringssl-static-2.0.81.Final-osx-x86_64.jar
-    md5: c91b4f831193be9ce0b6c5ca97463e20
+    target: netty-tcnative-boringssl-static-2.0.87.Final-osx-x86_64.jar
+    url: https://repo1.maven.org/maven2/io/netty/netty-tcnative-boringssl-static/2.0.87.Final/netty-tcnative-boringssl-static-2.0.87.Final-osx-x86_64.jar
+    md5: 4f5c754565faaa56b930e1fe5a934520
   - name: netty-tcnative-3
-    target: netty-tcnative-boringssl-static-2.0.81.Final-windows-x86_64.jar
-    url: https://repo1.maven.org/maven2/io/netty/netty-tcnative-boringssl-static/2.0.81.Final/netty-tcnative-boringssl-static-2.0.81.Final-windows-x86_64.jar
-    md5: c2414b1bde58000710525da5eab14e42
+    target: netty-tcnative-boringssl-static-2.0.87.Final-windows-x86_64.jar
+    url: https://repo1.maven.org/maven2/io/netty/netty-tcnative-boringssl-static/2.0.87.Final/netty-tcnative-boringssl-static-2.0.87.Final-windows-x86_64.jar
+    md5: 69467fea4d4105c66ee9f6b352ec9483
